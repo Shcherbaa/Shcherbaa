@@ -1,16 +1,27 @@
-## Ihar Shcharbitski — Cybersecurity Specialist
+# Ihar Shcharbitski
 
-**Areas of focus:**
-- Penetration testing & vulnerability assessment
-- SOC analysis
-- Network security & traffic analysis
-- Windows & Linux internals
-- PowerShell & Bash tooling
-- Home lab: Ryzen 9 3900X · RTX 3060 · VirtualBox
-  
+### DevSecOps Engineer / Offensive Security
+
+Focused on integrating security into infrastructure, automation, and CI/CD workflows.
+
+**Core Areas:**
+- DevSecOps & CI/CD Security
+- Linux Administration & System Internals
+- Docker & Container Security
+- Infrastructure Automation
+- Network Security & Traffic Analysis
+- Penetration Testing & Vulnerability Assessment
+- Python, Bash & PowerShell
+
+**Security & Infrastructure:**
+- Linux · Docker · GitHub Actions
+- CI/CD · Infrastructure as Code
+- Wazuh · SIEM · Network Analysis
+- Python · Bash · PowerShell
+
 **Certifications:**
-- Google Cybersecurity Certificate ✓
-- HTB Academy — CJCA path ✓
+- Google Cybersecurity Professional Certificate
+- HTB Certified Junior Cybersecurity Associate (CJCA)
 - HTB Academy — CPTS (currently enrolled)
   
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ihar%20Shcharbitski-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/ihar-shcharbitski/)
